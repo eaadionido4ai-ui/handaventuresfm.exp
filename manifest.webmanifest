@@ -1,0 +1,74 @@
+{
+  "id": "/handaventuresfm.exp/",
+  "name": "HANDAventures Exp",
+  "short_name": "HANDA Exp",
+  "description": "HANDAventures: Handling Adversities through Interactive Story Game Adventure. Choose-your-path stories about what to do before, during and after a typhoon, a flood, an earthquake, a landslide, a fire and a school lockdown, at home, at school and by the sea. In English, Tagalog and Taglish. Made for children about 7 to 12 years old. Plays without internet once it is installed.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#1b2a4a",
+  "theme_color": "#1b2a4a",
+  "lang": "en",
+  "dir": "ltr",
+  "categories": [
+    "education",
+    "games",
+    "kids"
+  ],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "screenshots/phone-title.jpg",
+      "sizes": "824x1784",
+      "type": "image/jpeg",
+      "form_factor": "narrow",
+      "label": "The title screen: the family in front of their house, the six stories to choose from, and the places where each one can happen"
+    },
+    {
+      "src": "screenshots/phone-choice.jpg",
+      "sizes": "824x1784",
+      "type": "image/jpeg",
+      "form_factor": "narrow",
+      "label": "A choice in The Moving Hill: play a jumping game over a crack in the ground, or keep away from it and tell Papa"
+    },
+    {
+      "src": "screenshots/phone-tip.jpg",
+      "sizes": "824x1784",
+      "type": "image/jpeg",
+      "form_factor": "narrow",
+      "label": "After a choice, in Tagalog: a safety tip about tsunamis and a safety star"
+    },
+    {
+      "src": "screenshots/wide-title.jpg",
+      "sizes": "1688x780",
+      "type": "image/jpeg",
+      "form_factor": "wide",
+      "label": "The title screen on a phone held sideways"
+    }
+  ]
+}
